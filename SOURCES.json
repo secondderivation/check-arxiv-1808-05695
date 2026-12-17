@@ -1,0 +1,88 @@
+{
+  "paper": "1808.05695v1",
+  "doi": "10.1103/physrevx.9.031020",
+  "checked": "2026-12-17",
+  "paper_files": {
+    "paper": "https://arxiv.org/abs/1808.05695v1",
+    "pdf_sha256": "a47fadbbca777e5e21cac1831e749cb4c3a37f1e16283a4e7f53adb63071efd0",
+    "source_url": "https://arxiv.org/e-print/1808.05695v1",
+    "source_sha256": "df4568d51e30976abcecc1734443909f9ea463c1789965b2a02db2ba79a185c8"
+  },
+  "plans": [
+    {
+      "file": "PROTOCOL.md",
+      "revision": "61bb6ec1f677749a0670cd69f445765a65d32074",
+      "sha256": "474592ed29b0209426acbe994a2de595849b2d2fb5c6b7804d29debe1081eb12",
+      "date": "2026-12-16T23:22:20+00:00"
+    },
+    {
+      "file": "G2-2026-12-17-C5-disposition.md",
+      "revision": "0ac08ef074c4cb26f69763adf86169a140ace5a0",
+      "sha256": "4a48fc36cf75e46faa547b1d96866c513711603bf3f2205ce5bd1ba08e918077",
+      "date": "2026-12-17T15:22:02+01:00"
+    },
+    {
+      "file": "G2-2026-12-17.md",
+      "revision": "0718a0e367d35c5b490c6695a1d999e882162817",
+      "sha256": "ce16fdd878104d94cc6fb2d9c93bebe20364f0b5ccce8f60dbd720504eb16a5d",
+      "date": "2026-12-17T11:14:55+01:00"
+    },
+    {
+      "file": "G2-A2-2026-12-17.md",
+      "revision": "7d43039964ec3a5b3fd41c3dc36a2afbc63e4a13",
+      "sha256": "1e303d2815e4ebc874f2af68611a98126b0da906333626378dba76dec815f9eb",
+      "date": "2026-12-17T13:00:52+01:00"
+    },
+    {
+      "file": "conventions.json",
+      "revision": "61bb6ec1f677749a0670cd69f445765a65d32074",
+      "sha256": "8065d49801088f5452c2c182d7fda550cbee891abd7683c99d819ef5de297aa2",
+      "date": "2026-12-16T23:22:20+00:00"
+    }
+  ],
+  "summary_sources": [
+    {
+      "file": "paper_values.json",
+      "revision": "61bb6ec1f677749a0670cd69f445765a65d32074",
+      "sha256": "1db18d66589a7c1e57aef5ac09b50201485c968a4e137fe78ceae580bfb77795",
+      "date": "2026-12-16T23:22:20+00:00"
+    },
+    {
+      "file": "REPORT-V6.md",
+      "revision": "46b227b9007b1ef407dda2b8dce4a9c6e762e2d6",
+      "sha256": "43ccdc4dd507336f80d69a7a41f13a1b2b413645ec380635aac534e77869eea6",
+      "date": "2026-12-17T17:05:32+00:00"
+    },
+    {
+      "file": "V6-RESPONSE.md",
+      "revision": "46b227b9007b1ef407dda2b8dce4a9c6e762e2d6",
+      "sha256": "c20f0b3825cf5ee2895d0157c8fd713affcd2cf0dae9cdb96cd7acc50a906717",
+      "date": "2026-12-17T17:05:32+00:00"
+    },
+    {
+      "file": "REPORT.md",
+      "revision": "ce3e0a2e0401c44a10484312ec9af2e5cea2120f",
+      "sha256": "3be731cd3ce4135051de818a12d10f4d67a79ddc34d6ab7ead52f9a0e99aca62",
+      "date": "2026-12-17T18:10:04+01:00"
+    },
+    {
+      "file": "REPORT.md",
+      "revision": "03cd92a8cabf22022153d22a741d163d0c25e180",
+      "sha256": "454a2d0164225be6bcb72e46182cd986a878e7f5fb2c370e1899b5110014ee35",
+      "date": "2026-12-17T17:10:38+01:00"
+    },
+    {
+      "file": "REPORT.md",
+      "revision": "167d8757095b55359b327e07a29cc186c43f8bd2",
+      "sha256": "64b7ef90d5274f47f27df96dbcc1abe523b6b58e1f11deaf34bb0f7cb90310b6",
+      "date": "2026-12-17T15:30:59+01:00"
+    },
+    {
+      "file": "c4.json",
+      "revision": "ad8dae92dca52bb44b3b62e3b14b2956455a6638",
+      "sha256": "463e56fba0084f6e014ec4e9b6808fa006fac53f3c44f41eccf3613863b8a20f",
+      "date": "2026-12-17T14:09:14+00:00"
+    }
+  ],
+  "values_sha256": "fa0d2548260c8d5dc4ce835a672f19ab9f79e035ae3237d38c606d05b43ef14e"
+}

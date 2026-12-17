@@ -1,0 +1,118 @@
+{
+  "_about": "Conventions (arXiv:1808.05695v1, Ren, Kwa, Kaplinghat & Yu, PRX 9, 031020). Fixed before any run; readings are never mixed.",
+  "constants": {
+    "G_kpc_kms2_per_Msun": 4.300917e-06,
+    "kpc_cm": 3.0856775814913673e+21,
+    "Msun_g": 1.98847e+33,
+    "km_s_in_kpc_Gyr": 1.0227121650537077,
+    "kms2_per_kpc_in_m_s2": 3.2407792894443656e-14
+  },
+  "sparc": {
+    "zip": "Rotmod_LTG.zip",
+    "sha256": "0a80cc90714828cc28b7dd57923576714d209f2490328c087c4a4ad607faf588",
+    "mrt": "SPARC_Lelli2016c.mrt",
+    "mrt_sha256": "5aa0501f6b0d881fa579030e315e7b5b6ef561a5bd3a07472f9929c7e5728243",
+    "n_galaxies": 175
+  },
+  "model": {
+    "sigma_over_m_cm2_g": 3.0,
+    "t_age_Gyr": 10.0,
+    "N_sc": 1.0,
+    "r_start_kpc": 0.0001,
+    "r_end_kpc": 1000.0,
+    "n_steps": 3000,
+    "_rate": "r1 where rho_iso(r1) (sigma/m) (4/sqrt(pi)) sigma0 t_age = N_sc (Methods, Eq. r1); NFW (rho_s, r_s) from continuity of density and enclosed mass at r1; Vmax, rmax of that NFW (CDM counterpart).",
+    "potential": {
+      "ms_best": "all",
+      "ms_median": "all",
+      "cs": "disk",
+      "_note": "MS (spherical) puts disk, bulge and gas in the potential; CS (thin-disk templates) puts only the disk in the potential but all components in V_tot. A reproduces CS only in the spherical approximation (Methods: 10-20 % agreement), so CS rows are descriptive."
+    },
+    "baryon_inner": {
+      "B1": "M_b proportional to r^3 inside the first data radius (constant-density core)",
+      "B2": "M_b proportional to r^2 inside the first data radius (V_b^2 linear in r)"
+    },
+    "baryon_outer": "M_b constant beyond the last data radius",
+    "baryon_between": "M_b = max(V_b^2, 0) r / G at data radii, linear in r between them",
+    "dof": {
+      "D1": "N - 4",
+      "D2": "N - 3 without bulge, N - 4 with bulge (Vbul not all zero)"
+    },
+    "h": {
+      "H1": 0.7,
+      "H2": 0.671
+    },
+    "rho_crit_h2_Msun_kpc3": 277.536627,
+    "alpha_radius_frac_r200": 0.015
+  },
+  "c3": {
+    "_question": "Do the reported self-interacting halos account for the range of inner speeds at fixed outer speed?",
+    "row_sets": [
+      "ms_best",
+      "cs"
+    ],
+    "r_in": {
+      "I1": "2 kpc",
+      "I2": "R_disk (SPARC table)",
+      "I3": "2 R_disk"
+    },
+    "errors": {
+      "E1": "errV",
+      "E2": "errV (+) 0.05 Vflat in quadrature"
+    },
+    "panels": "Table S1 panels (14 galaxies each); also the full 135 in four Vflat quartile groups (descriptive)",
+    "normalise": "u = V(r_in)/Vflat (SPARC Vflat); V_obs and its error interpolated linearly in r; r_in outside the data range: galaxy skipped and counted",
+    "decision": {
+      "span_ratio": [
+        0.8,
+        1.25
+      ],
+      "spearman_min": 0.8,
+      "frac_pull_le2_min": 0.8,
+      "_rule": "Under a reading (row set, B, I, E) the model accounts for the range if in every Table S1 panel span_mod/span_obs lies in [0.8, 1.25], Spearman(u_obs, u_mod) >= 0.8 and at least 80 % of galaxies have |V_mod - V_obs| <= 2 err at r_in. Holds under no reading: S0 candidate; fails under every reading of ms_best with E2 for two or more panels: S1 review flag (conditional on A's model reconstruction)."
+    }
+  },
+  "c4": {
+    "tol": {
+      "Vmax_rel": [
+        0.03,
+        0.1
+      ],
+      "rmax_rel": [
+        0.03,
+        0.1
+      ],
+      "chi2_abs_rel": [
+        [
+          0.05,
+          0.1
+        ],
+        [
+          0.1,
+          0.25
+        ]
+      ],
+      "alpha_abs": [
+        0.03,
+        0.1
+      ]
+    },
+    "_grade": "R within the first tolerance, W within the second, else M. chi2: |diff| <= max(abs, rel x printed). A row-set quantity is reproduced under a reading if at least 90 % of galaxies are R."
+  },
+  "c5": {
+    "tophat": {
+      "T1": 0.33,
+      "T2": 0.165,
+      "_note": "printed '0.33 dex spread ... +-3 sigma': T1 half-width 0.33 (3 x 0.11), T2 total width 0.33"
+    },
+    "cs_band_sigma": 2.0,
+    "upsilon_hist_bin": 0.1,
+    "upsilon_hist_max": 3.0,
+    "vmax_grid_kms": [
+      30.0,
+      300.0,
+      28
+    ],
+    "tol_rel": 0.05
+  }
+}

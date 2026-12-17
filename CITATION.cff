@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite the reviewed paper as well as this check."
+title: "Second Derivation review of 1808.05695v1"
+version: 0.1.0-rc1
+authors:
+  - name: Second Derivation
+url: https://github.com/secondderivation/check-arxiv-1808-05695
+references:
+  - type: article
+    title: "Reconciling the Diversity and Uniformity of Galactic Rotation Curves with Self-Interacting Dark Matter"
+    authors:
+      - name: "Tao Ren"
+      - name: "Anna Kwa"
+      - name: "Manoj Kaplinghat"
+      - name: "Hai-Bo Yu"
+    doi: 10.1103/physrevx.9.031020
+    url: https://arxiv.org/abs/1808.05695v1
